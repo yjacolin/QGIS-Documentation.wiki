@@ -3,7 +3,7 @@
 ## QGIS-Documentation Clone
 
 First you need to clone the QGIS-Documentation into your github account. Go to 
-the (QGIS-Documentation repository)[https://github.com/qgis/QGIS-Documentation] 
+the [QGIS-Documentation repository](https://github.com/qgis/QGIS-Documentation) 
 page and click on the **Fork** button.
 
 Few secondes later, in your github account you can find your QGIS-Documentation 
