@@ -7,7 +7,7 @@ the [QGIS-Documentation repository](https://github.com/qgis/QGIS-Documentation)
 page and click on the **Fork** button.
 
 Few secondes later, in your github account you can find your QGIS-Documentation 
-clone (Here an example in my account https://github.com/yjacolin/QGIS-Documentation).
+clone (Here an example in my account [https://github.com/yjacolin/QGIS-Documentation](https://github.com/yjacolin/QGIS-Documentation)).
 
 ## Local repository
 
